@@ -1,0 +1,65 @@
+// DM Environment file for Naruto BlindSpot of the Souls.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Administrators.dm"
+#include "Anti Akatsuki.dm"
+#include "Auto Delay Shit.dm"
+#include "Auto Tourny System.dm"
+#include "BigIcon.dm"
+#include "BS.dm"
+#include "Bunshins.dm"
+#include "ChuuninExam.dm"
+#include "Code Ban System.dm"
+#include "Danzo.dm"
+#include "Day and Night System.dm"
+#include "Demon System.dm"
+#include "Eight Inner Gates.dm"
+#include "Guilds.dm"
+#include "html colors.dm"
+#include "Lag Gaurd.dm"
+#include "Leveling System.dm"
+#include "Mangekyou Blind System.dm"
+#include "Medals.dm"
+#include "Multi Key Check.dm"
+#include "Naruto BlindSpot of the Souls.dm"
+#include "New GM System.dm"
+#include "Ninja Missions.dm"
+#include "NPCs.dm"
+#include "Objects.dm"
+#include "Owner House.dm"
+#include "Ownerlog.dm"
+#include "Pet System.dm"
+#include "Player Login.dm"
+#include "Puppets.dm"
+#include "Reset Stats Verb.dm"
+#include "Ricky-no blind.dm"
+#include "Sharingafixihope.dm"
+#include "Spamgaurd.dm"
+#include "Spawn 4 Doujutsu.dm"
+#include "Summon.dm"
+#include "System Ranks.dm"
+#include "Techs.dm"
+#include "Techs2.dm"
+#include "Techs3.dm"
+#include "Techs4.dm"
+#include "Techs5.dm"
+#include "Turfs.dm"
+#include "Vars2.dm"
+#include "Verbs.dm"
+#include "War.dm"
+#include "Lifestyle.dmm"
+#include "New map.dmm"
+#include "backup\Lifestyle.dmm"
+#include "nwots\skin.dmf"
+// END_INCLUDE

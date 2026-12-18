@@ -1,0 +1,21 @@
+// DM environment file for Axerob.NWOTS: skin.dme
+
+// BEGIN_INTERNALS
+/*
+FILE: k.dmf
+DIR:
+MAP_ICON_TYPE: 0
+AUTO_FILE_DIR: ON
+*/
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_INCLUDE
+#include "skin.dmf"
+// END_INCLUDE
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES

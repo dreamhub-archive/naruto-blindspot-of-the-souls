@@ -1,0 +1,60 @@
+mob/staff/verb
+	ResetStat(mob/M in world)
+		set category = "Staff"
+		set name = "Reset Stat of a Player to Beginning"
+		M.health=100
+		M.maxhealth=100
+		M.chakra=150
+		M.Mchakra=150
+		M.tai=10
+		M.Mtai=10
+		M.nin=10
+		M.Mnin=10
+		M.gen=10
+		M.Mgen=10
+		M.kills=0
+		M.missingkills=0
+		M.BunshinN=0
+		M.hengeN=0
+		M.KawaN=0
+		M.Suses=0
+		M.calories=0
+		M.Konchuu=0
+		M.dmission=0
+		M.cmission=0
+		M.bmission=0
+		M.amission=0
+		M.smission=0
+		M.shurikenskill=0
+		M.kunaiskill=0
+		M.sealtime=25
+		M.seals=1
+		M.ChakraC=50
+		M.frogsummoning=0
+		M.slugsummoning=0
+		M.Kyuubisummoning=0
+		M.snakesummoning=0
+		M.deaths=0
+		M<<"Your Stats has been reset by [src]."
+mob/staff/verb
+	MassStatsBoost(mob/M in world)
+		set category = "Staff"
+		set name = "Mass Stats Boost"
+		M.maxhealth += 15000000
+		M.Mnin += 10000000
+		M.Mgen += 10000000
+		M.Mtai += 10000000
+		M.nin += 10000000
+		M.gen += 10000000
+		M.tai += 10000000
+		M.Suses += 10000
+		M.Mchakra += 15000000
+		M.lotusS += 10000000
+		M.shurikenskill += 1000000
+		M.kunaiskill += 1000000
+		M.kills += 1000
+		M.missingkills += 1500
+		M.frogsummoning+=500
+		M.slugsummoning+=500
+		M.Kyuubisummoning+=500
+		M.snakesummoning+=500
