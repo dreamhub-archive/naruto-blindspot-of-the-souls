@@ -18,7 +18,7 @@ Alongside it are a demon system for tailed beasts, Deidara's clay body bombs and
 | **Contents** | 46 source files · 3 maps · 669 icon sheets · 2 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-blindspot-of-the-souls
+https://atomixentertainment.org/naruto-blindspot-of-the-souls
 
 > **4 chat log files held back.** This project was archived with
 > its server's own player conversation logs. Those are other people's
